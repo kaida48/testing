@@ -1,0 +1,6 @@
+{
+    "name": "ShowToken",
+    "description": "Show your own token (only you can see this)",
+    "authors": [{ "name": "kaida48", "id": "0" }],
+    "main": "src/index.tsx"
+}
